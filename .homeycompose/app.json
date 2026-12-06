@@ -14,6 +14,7 @@
   "description": {
     "en": "Make every evening glow with dynamic, colorful light."
   },
+  "support": "https://github.com/RasmusSlot/homey-hue-festavia/issues",
   "category": [
     "lights"
   ],
