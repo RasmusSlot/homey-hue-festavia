@@ -1,4 +1,4 @@
-# Homey Hue Festavia
+# Philips Hue Festavia
 
 Control Philips Hue Festavia lights directly from Homey over Zigbee. A Hue Bridge is not required.
 

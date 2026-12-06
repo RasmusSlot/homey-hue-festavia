@@ -10,10 +10,10 @@
     "local"
   ],
   "name": {
-    "en": "Hue Festavia"
+    "en": "Philips Hue Festavia"
   },
   "description": {
-    "en": "Advanced support for Phillips Hue Festavia Lights."
+    "en": "Make every evening glow with dynamic, colorful light."
   },
   "category": [
     "lights"
@@ -117,6 +117,11 @@
         "light_mode",
         "festavia_effect"
       ],
+      "images": {
+        "small": "/drivers/festavia/assets/images/small.jpg",
+        "large": "/drivers/festavia/assets/images/large.jpg",
+        "xlarge": "/drivers/festavia/assets/images/xlarge.jpg"
+      },
       "zigbee": {
         "manufacturerName": [
           "Signify Netherlands B.V."

@@ -15,6 +15,11 @@
     "light_mode",
     "festavia_effect"
   ],
+  "images": {
+    "small": "/drivers/festavia/assets/images/small.jpg",
+    "large": "/drivers/festavia/assets/images/large.jpg",
+    "xlarge": "/drivers/festavia/assets/images/xlarge.jpg"
+  },
   "zigbee": {
     "manufacturerName": [
       "Signify Netherlands B.V."
