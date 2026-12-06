@@ -26,5 +26,196 @@
   "author": {
     "name": "Rasmus Slot"
   },
-  "esm": true
+  "esm": true,
+  "flow": {
+    "actions": [
+      {
+        "title": {
+          "en": "Set native effect"
+        },
+        "titleFormatted": {
+          "en": "Set native effect to [[effect]]"
+        },
+        "args": [
+          {
+            "name": "device",
+            "type": "device",
+            "filter": "driver_id=festavia"
+          },
+          {
+            "name": "effect",
+            "type": "dropdown",
+            "title": {
+              "en": "Effect"
+            },
+            "values": [
+              {
+                "id": "none",
+                "label": {
+                  "en": "None"
+                }
+              },
+              {
+                "id": "candle",
+                "label": {
+                  "en": "Candle"
+                }
+              },
+              {
+                "id": "fireplace",
+                "label": {
+                  "en": "Fireplace"
+                }
+              },
+              {
+                "id": "colorloop",
+                "label": {
+                  "en": "Prism"
+                }
+              },
+              {
+                "id": "sparkle",
+                "label": {
+                  "en": "Sparkle"
+                }
+              },
+              {
+                "id": "opal",
+                "label": {
+                  "en": "Opal"
+                }
+              },
+              {
+                "id": "glisten",
+                "label": {
+                  "en": "Glisten"
+                }
+              }
+            ]
+          }
+        ],
+        "id": "set_festavia_effect"
+      }
+    ]
+  },
+  "drivers": [
+    {
+      "name": {
+        "en": "Hue Festavia"
+      },
+      "class": "light",
+      "connectivity": [
+        "zigbee"
+      ],
+      "capabilities": [
+        "onoff",
+        "dim",
+        "light_hue",
+        "light_saturation",
+        "light_temperature",
+        "light_mode",
+        "festavia_effect"
+      ],
+      "zigbee": {
+        "manufacturerName": [
+          "Signify Netherlands B.V."
+        ],
+        "productId": [
+          "LCX012",
+          "LCX015",
+          "LCX016",
+          "LCX017",
+          "LCX024",
+          "LCX025",
+          "LCX026",
+          "LCX027",
+          "LCX028",
+          "LCX029",
+          "LCX030",
+          "LCX048",
+          "LCX049"
+        ],
+        "endpoints": {
+          "11": {
+            "clusters": [
+              0,
+              3,
+              4,
+              5,
+              6,
+              8,
+              768,
+              64515
+            ],
+            "bindings": []
+          }
+        },
+        "learnmode": {
+          "image": "/drivers/festavia/assets/icon.svg",
+          "instruction": {
+            "en": "Factory-reset your Festavia using its product instructions, power it on, and keep it near Homey while pairing."
+          }
+        }
+      },
+      "id": "festavia"
+    }
+  ],
+  "capabilities": {
+    "festavia_effect": {
+      "type": "enum",
+      "title": {
+        "en": "Effect"
+      },
+      "desc": {
+        "en": "Last effect set by this app. Choose None to stop."
+      },
+      "getable": true,
+      "setable": true,
+      "uiComponent": "picker",
+      "values": [
+        {
+          "id": "none",
+          "title": {
+            "en": "None"
+          }
+        },
+        {
+          "id": "candle",
+          "title": {
+            "en": "Candle"
+          }
+        },
+        {
+          "id": "fireplace",
+          "title": {
+            "en": "Fireplace"
+          }
+        },
+        {
+          "id": "colorloop",
+          "title": {
+            "en": "Prism"
+          }
+        },
+        {
+          "id": "sparkle",
+          "title": {
+            "en": "Sparkle"
+          }
+        },
+        {
+          "id": "opal",
+          "title": {
+            "en": "Opal"
+          }
+        },
+        {
+          "id": "glisten",
+          "title": {
+            "en": "Glisten"
+          }
+        }
+      ]
+    }
+  }
 }

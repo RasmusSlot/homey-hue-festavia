@@ -4,17 +4,22 @@
   "scripts": {
     "build": "tsc",
     "lint": "eslint --ext .js,.ts --ignore-path .gitignore .",
-    "dev": "homey app run"
+    "dev": "homey app run",
+    "test:effects": "node --experimental-test-module-mocks --test test/festavia-effects.test.mjs test/festavia-device.test.mjs test/festavia-flow.test.mjs"
   },
   "type": "module",
   "devDependencies": {
-    "homey": "~4.6.4",
     "@tsconfig/node16": "^16.1.10",
     "@types/homey": "npm:homey-apps-sdk-v3-types@^1.8.4",
     "@types/node": "^26.6.11",
     "@typescript/native": "npm:typescript@^7.0.2",
     "eslint": "~8.57.1",
     "eslint-config-athom": "~4.0.2",
+    "homey": "~4.6.4",
     "typescript": "npm:@typescript/typescript6@^6.0.2"
+  },
+  "dependencies": {
+    "homey-zigbeedriver": "2.2.19",
+    "zigbee-clusters": "3.9.1"
   }
 }

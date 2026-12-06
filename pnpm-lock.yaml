@@ -7,6 +7,13 @@ settings:
 importers:
 
   .:
+    dependencies:
+      homey-zigbeedriver:
+        specifier: 2.2.19
+        version: 2.2.19(zigbee-clusters@3.9.1)
+      zigbee-clusters:
+        specifier: 3.9.1
+        version: 3.9.1
     devDependencies:
       '@tsconfig/node16':
         specifier: ^16.1.10
@@ -43,6 +50,10 @@ packages:
     peerDependenciesMeta:
       zod:
         optional: true
+
+  '@athombv/data-types@1.3.0':
+    resolution: {integrity: sha512-XJ7oMzKFcZdw2LpiBcr8QVmtQXkCpnOpDGpQ2iM2vuKjzosXQjAB0XUgKl+yubDNTFkTNa8mcFS5QdFP51O7pg==}
+    engines: {node: '>=12.0.0'}
 
   '@babel/runtime@7.29.17':
     resolution: {integrity: sha512-CvlZdpED5dsu21yK0DfpXksJWt1zeW09lY49hp7P9cA5Qedx/QkwEs1PfluSJjijH9i94oT9LmtgGWlPY8ISzw==}
@@ -290,6 +301,9 @@ packages:
   '@types/responselike@1.0.3':
     resolution: {integrity: sha512-H/+L+UkTV33uf49PH5pCAUBVPNj2nDBXTN+qS1dOwyyg24l3CcicicCA7ca+HMvJBZcFgl5r8e+RR6elsb4Lyw==}
 
+  '@types/tinycolor2@1.4.6':
+    resolution: {integrity: sha512-iEN8J0BoMnsWBqjVbWH/c0G0Hh7O21lpR2/+PrvAVgWdzL7eexIFm4JN/Wn10PTcmNdtS6U67r499mlWMXOxNw==}
+
   '@types/ws@8.18.2':
     resolution: {integrity: sha512-67MQl+fpWKVTT1NYdnmo3U4sc/xPo/zQBncVnI74qmQa0z/b+1g6iYqNmGCPbxO+zz2aklb08a0oHfegiVd0/w==}
 
@@ -511,6 +525,9 @@ packages:
   ajv@6.15.0:
     resolution: {integrity: sha512-fgFx7Hfoq60ytK2c7DhnF8jIvzYgOMxfugjLOSMHjLIPgenqa7S7oaagATUq99mV6IYvN2tRmC0wnTYX6iPbMw==}
 
+  almost-equal@1.1.0:
+    resolution: {integrity: sha512-0V/PkoculFl5+0Lp47JoxUcO0xSxhIBvm+BxHdD/OgXNmdRpRHCFnKVuUoWyS9EzQP+otSGv0m9Lb4yVkQBn2A==}
+
   ansi-align@3.0.1:
     resolution: {integrity: sha512-IOfwwBF5iczOjp/WeY4YxyjqAFMQoZufdQWDd19SEExbVLNXqvpzSJ/M7Za4/sCPmQ0+GRquoA7bGcINcxew6w==}
 
@@ -717,6 +734,9 @@ packages:
 
   color-name@1.1.4:
     resolution: {integrity: sha512-dOy+3AuW3a2wNbZHIuMZpTcgjGuLU/uBL/ubcZF9OXbDo8ff4O8yVp5Bf0efS8uEoYo5q4Fx7dY9OgQGXgAsQA==}
+
+  color-space@1.16.0:
+    resolution: {integrity: sha512-A6WMiFzunQ8KEPFmj02OnnoUnqhmSaHaZ/0LVFcPTdlvm8+3aMJ5x1HRHy3bDHPkovkf4sS0f4wsVvwk71fKkg==}
 
   color-string@1.9.1:
     resolution: {integrity: sha512-shrVawQFojnZv6xM40anx4CkoDP+fZsw/ZerEMsW/pyzsRbElpsL/DBVW7q3ExxwusdNXI3lXpuhEZkzs8p5Eg==}
@@ -1348,10 +1368,19 @@ packages:
       openai:
         optional: true
 
+  homey-zigbeedriver@2.2.19:
+    resolution: {integrity: sha512-ZJftpnbGZJviD77NhTQgDNXd/z0w3oKiozP5IEl71Fr4FPLrLmYjmb5wIrpFgmg7Jqt8hcAu2oRy6VX+O65amA==}
+    engines: {node: '>=22'}
+    peerDependencies:
+      zigbee-clusters: ^2.1.2 || ^3.0.2
+
   homey@4.6.4:
     resolution: {integrity: sha512-J7uB67hTKwE6XCJhsGmVdv+Olp2uCPsHIVBBQ7qgTL5rL3m2nqTmzA/WkPgI6bT91CGYSxUsSD80nyl0znMYVA==}
     engines: {node: '>=24'}
     hasBin: true
+
+  hsluv@0.0.3:
+    resolution: {integrity: sha512-08iL2VyCRbkQKBySkSh6m8zMUa3sADAxGVWs3Z1aPcUkTJeK0ETG4Fc27tEmQBGUAXZjIsXOZqBvacuVNSC/fQ==}
 
   http-cache-semantics@4.3.0:
     resolution: {integrity: sha512-M5t5LlJpS1UHMjvwRQVdFHvPISGeLAxNcrWuJkeGh0KxsqCHZ1O3NXZU/8x7cD0BDcGW8kapxMKTvwlqrNkHkA==}
@@ -1744,6 +1773,10 @@ packages:
 
   ms@2.1.3:
     resolution: {integrity: sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA==}
+
+  mumath@3.3.4:
+    resolution: {integrity: sha512-VAFIOG6rsxoc7q/IaY3jdjmrsuX9f15KlRLYTHmixASBZkZEKC1IFqE2BC5CdhXmK6WLM1Re33z//AGmeRI6FA==}
+    deprecated: Redundant dependency in your project.
 
   mute-stream@0.0.8:
     resolution: {integrity: sha512-nnbWWOkoWyUsTjKrhgD0dcz22mdkSnpYqbEjIm2nhwhuxlSkpywJmBo8h0ZqJdkp73mb90SssHkN4rsRaBAfAA==}
@@ -2251,6 +2284,9 @@ packages:
     resolution: {integrity: sha512-wXR/dYpcqKmfWpEdZjiKJOwCNFndD0DMnrW/cYjVGttEkBfVgcLFHoNrlj47mjOVic9yyNu65alsgF4NQyTa2g==}
     engines: {node: '>=12.0.0'}
 
+  tinygradient@1.1.5:
+    resolution: {integrity: sha512-8nIfc2vgQ4TeLnk2lFj4tRLvvJwEfQuabdsmvDdQPT0xlk9TaNtpGd6nNRxXoK6vQhN6RSzj+Cnp5tTQmpxmbw==}
+
   tmp-promise@3.0.3:
     resolution: {integrity: sha512-RwM7MoPojPxsOBYnyd2hy0bxtIlVrihNs9pj5SUvY8Zz1sQcQG2tG1hSr8PDxfgEB8RNKDhqbIlroIarSNDNsQ==}
 
@@ -2522,11 +2558,17 @@ packages:
     resolution: {integrity: sha512-rVksvsnNCdJ/ohGc6xgPwyN8eheCxsiLM8mxuE/t/mOVqJewPuO1miLpTHQiRgTKCLexL4MeAFVagts7HmNZ2Q==}
     engines: {node: '>=10'}
 
+  zigbee-clusters@3.9.1:
+    resolution: {integrity: sha512-nE92iwrX3AlqWt6BHOjNbfcW0IWr4IN22zrMNOv6J6ScOVH2/Uml6xVbYP9h6m/BDptLC9PoJJig3/XKrOLCsg==}
+    engines: {node: '>=22'}
+
 snapshots:
 
   '@anthropic-ai/sdk@0.91.1':
     dependencies:
       json-schema-to-ts: 3.1.1
+
+  '@athombv/data-types@1.3.0': {}
 
   '@babel/runtime@7.29.17': {}
 
@@ -2745,6 +2787,8 @@ snapshots:
     dependencies:
       '@types/node': 26.6.11
 
+  '@types/tinycolor2@1.4.6': {}
+
   '@types/ws@8.18.2':
     dependencies:
       '@types/node': 26.6.11
@@ -2939,6 +2983,8 @@ snapshots:
       fast-json-stable-stringify: 2.1.0
       json-schema-traverse: 0.4.1
       uri-js: 4.4.1
+
+  almost-equal@1.1.0: {}
 
   ansi-align@3.0.1:
     dependencies:
@@ -3181,6 +3227,11 @@ snapshots:
       color-name: 1.1.4
 
   color-name@1.1.4: {}
+
+  color-space@1.16.0:
+    dependencies:
+      hsluv: 0.0.3
+      mumath: 3.3.4
 
   color-string@1.9.1:
     dependencies:
@@ -4010,6 +4061,12 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
+  homey-zigbeedriver@2.2.19(zigbee-clusters@3.9.1):
+    dependencies:
+      color-space: 1.16.0
+      tinygradient: 1.1.5
+      zigbee-clusters: 3.9.1
+
   homey@4.6.4(ws@8.23.1):
     dependencies:
       '@anthropic-ai/sdk': 0.91.1
@@ -4046,6 +4103,8 @@ snapshots:
       - utf-8-validate
       - ws
       - zod
+
+  hsluv@0.0.3: {}
 
   http-cache-semantics@4.3.0: {}
 
@@ -4416,6 +4475,10 @@ snapshots:
   ms@2.0.0: {}
 
   ms@2.1.3: {}
+
+  mumath@3.3.4:
+    dependencies:
+      almost-equal: 1.1.0
 
   mute-stream@0.0.8: {}
 
@@ -5065,6 +5128,11 @@ snapshots:
       fdir: 6.5.0(picomatch@4.0.7)
       picomatch: 4.0.7
 
+  tinygradient@1.1.5:
+    dependencies:
+      '@types/tinycolor2': 1.4.6
+      tinycolor2: 1.6.0
+
   tmp-promise@3.0.3:
     dependencies:
       tmp: 0.2.7
@@ -5353,3 +5421,10 @@ snapshots:
   yeast@0.1.2: {}
 
   yocto-queue@0.1.0: {}
+
+  zigbee-clusters@3.9.1:
+    dependencies:
+      '@athombv/data-types': 1.3.0
+      debug: 4.4.3
+    transitivePeerDependencies:
+      - supports-color
