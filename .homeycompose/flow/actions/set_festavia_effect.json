@@ -1,0 +1,66 @@
+{
+  "title": {
+    "en": "Set native effect"
+  },
+  "titleFormatted": {
+    "en": "Set native effect to [[effect]]"
+  },
+  "args": [
+    {
+      "name": "device",
+      "type": "device",
+      "filter": "driver_id=festavia"
+    },
+    {
+      "name": "effect",
+      "type": "dropdown",
+      "title": {
+        "en": "Effect"
+      },
+      "values": [
+        {
+          "id": "none",
+          "label": {
+            "en": "None"
+          }
+        },
+        {
+          "id": "candle",
+          "label": {
+            "en": "Candle"
+          }
+        },
+        {
+          "id": "fireplace",
+          "label": {
+            "en": "Fireplace"
+          }
+        },
+        {
+          "id": "colorloop",
+          "label": {
+            "en": "Prism"
+          }
+        },
+        {
+          "id": "sparkle",
+          "label": {
+            "en": "Sparkle"
+          }
+        },
+        {
+          "id": "opal",
+          "label": {
+            "en": "Opal"
+          }
+        },
+        {
+          "id": "glisten",
+          "label": {
+            "en": "Glisten"
+          }
+        }
+      ]
+    }
+  ]
+}
